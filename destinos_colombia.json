@@ -1,0 +1,65 @@
+[
+  {
+    "ciudad": "Medellín",
+    "tipo": "cultura",
+    "texto": "El Pueblito Paisa ofrece una vista panorámica del Valle de Aburrá; el Museo de Antioquia y la Plaza Botero exhiben obras emblemáticas del maestro Fernando Botero; el tranvía y metrocable permiten conocer barrios tradicionales con fácil acceso."
+  },
+  {
+    "ciudad": "Medellín",
+    "tipo": "naturaleza",
+    "texto": "El Jardín Botánico es ideal para caminatas tranquilas y contacto con flora; el Parque Arví destaca por sus senderos ecológicos; la Comuna 13, además de su arte urbano, permite caminatas suaves con miradores naturales."
+  },
+  {
+    "ciudad": "Medellín",
+    "tipo": "gastronomia",
+    "texto": "En Provenza y El Poblado se concentran restaurantes de alta cocina; la gastronomía paisa incluye bandeja paisa tradicional, arepa antioqueña y cafés de origen; mercados como Mercado del Río ofrecen propuestas variadas."
+  },
+
+  {
+    "ciudad": "Cali",
+    "tipo": "cultura",
+    "texto": "El Barrio San Antonio destaca por su arquitectura colonial y cafés culturales; el Bulevar del Río y La Ermita son símbolos de la ciudad; museos como La Tertulia ofrecen arte moderno; el Cristo Rey ofrece vistas panorámicas."
+  },
+  {
+    "ciudad": "Cali",
+    "tipo": "naturaleza",
+    "texto": "El Cerro de las Tres Cruces es un punto clásico para caminatas; el Zoológico de Cali es uno de los más reconocidos de Latinoamérica; la ribera del Río Cali permite caminatas suaves y observación de fauna."
+  },
+  {
+    "ciudad": "Cali",
+    "tipo": "gastronomia",
+    "texto": "La cocina caleña incluye empanadas vallunas, marranitas, champús y cholado; zonas como Granada y Ciudad Jardín reúnen restaurantes representativos; la cultura salsera influye en bares y restaurantes temáticos."
+  },
+
+  {
+    "ciudad": "Cartagena",
+    "tipo": "cultura",
+    "texto": "El Centro Histórico y la Ciudad amurallada son patrimonio de la humanidad; la Torre del Reloj, San Felipe de Barajas y Getsemaní son esenciales para conocer historia y arquitectura colonial."
+  },
+  {
+    "ciudad": "Cartagena",
+    "tipo": "naturaleza",
+    "texto": "Las Islas del Rosario ofrecen playas con aguas cristalinas ideales para snorkel; Playa Blanca en Barú destaca por su arena blanca; la bahía de Cartagena permite paseos en lancha y atardeceres icónicos."
+  },
+  {
+    "ciudad": "Cartagena",
+    "tipo": "gastronomia",
+    "texto": "El pescado frito con patacón es típico de la costa; en Getsemaní y Bocagrande se encuentran restaurantes de comida caribeña contemporánea; mercados como Bazurto ofrecen sabores locales auténticos."
+  },
+
+  {
+    "ciudad": "Santa Marta",
+    "tipo": "cultura",
+    "texto": "El Centro Histórico y la Quinta de San Pedro Alejandrino permiten conocer la historia colonial y la vida de Simón Bolívar; Taganga conserva un estilo tradicional de pueblo pesquero."
+  },
+  {
+    "ciudad": "Santa Marta",
+    "tipo": "naturaleza",
+    "texto": "El Parque Tayrona ofrece playas y senderos icónicos como Cabo San Juan; Minca destaca por cascadas, café de montaña y miradores; la Sierra Nevada ofrece naturaleza exuberante."
+  },
+  {
+    "ciudad": "Santa Marta",
+    "tipo": "gastronomia",
+    "texto": "La cocina samaria incluye ceviches frescos, arepas de huevo y pescado de la zona; la zona del Rodadero ofrece variedad en mariscos; Minca suma cafés artesanales y propuestas orgánicas."
+  }
+]
